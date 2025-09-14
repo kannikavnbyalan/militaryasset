@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prediction Result</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #e0f2f7; /* Light cyan background */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #263238; /* Dark blue-gray text */
+        }
+        h1 {
+            color: #0277bd; /* A brighter blue */
+            margin-bottom: 20px;
+        }
+        img {
+            border: 1px solid #b0bec5; /* Light gray-blue border */
+            border-radius: 5px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        p {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #4caf50; /* A more vibrant green */
+            margin-bottom: 20px;
+        }
+        .confidence {
+            color: #78909c; /* A softer gray-blue */
+            font-weight: normal;
+        }
+        a {
+            color: #00897b; /* Teal link color */
+            text-decoration: none;
+            padding: 10px 20px;
+            border: 1px solid #00897b;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        a:hover {
+            background-color: #00897b;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>Result</h1>
+    <img src="{{ url_for('static', filename='uploads/' + filename) }}"
+         alt="Uploaded Image"
+         width="300"><br><br>
+    <p><strong>Detected class: {{ prediction }}</strong></p>
+    <p class="confidence">Confidence: {{ confidence }}</p>
+    <a href="{{ url_for('upload_file') }}">Upload another image</a>
+</body>
+</html>

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/vnkin/OneDrive/Documents/major/runs/mlflow/778450424601858568/0491c88392b64791b7748958e5383c65/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '778450424601858568'
+lifecycle_stage: active
+run_id: 0491c88392b64791b7748958e5383c65
+run_name: train14
+run_uuid: 0491c88392b64791b7748958e5383c65
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1745311423967
+status: 1
+tags: []
+user_id: vnkin
